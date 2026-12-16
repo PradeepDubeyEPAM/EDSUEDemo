@@ -287,8 +287,10 @@ header img {
 
 /* =========================================
    RAM HOMEPAGE PAGE — GLOBAL OVERRIDES
-   Scoped to .ram-homepage-page so no other
-   pages are affected.
+   The .ram-homepage-page class is applied to
+   every page by scripts.js, so these rules
+   affect all pages. Default-content sections
+   get their container back in rule 4b.
 ========================================= */
 
 /* 1. Kill the 64px header height reservation —
@@ -323,6 +325,24 @@ header img {
   max-width: none;
   padding: 0;
   margin: 0;
+}
+
+/* 4b. Restore the standard container for default-content sections (no ram- class inside).
+       Also center the section: rule 2 zeroes the auto margins the 1320px cap depends on. */
+.ram-homepage-page main>.section:not(:has([class^="ram-"], [class*=" ram-"])) {
+  margin: 0 auto;
+}
+
+.ram-homepage-page main>.section:not(:has([class^="ram-"], [class*=" ram-"]))>div {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+@media (width >= 900px) {
+  .ram-homepage-page main>.section:not(:has([class^="ram-"], [class*=" ram-"]))>div {
+    padding: 0 32px;
+  }
 }
 
 /* 5. Restore link colors to inherit inside homepage blocks
