@@ -261,7 +261,7 @@ describe('contact-us-form decorate', () => {
       fill(block, valid);
       submit(block);
       expect(block.querySelector('.contact-us-form-thank-you').textContent)
-        .to.equal('Thank you. We have received your message.');
+        .to.equal('Thank you. We have received your data submitted through form.');
     });
 
     it('keeps exactly one thank-you node after repeated submissions', () => {
@@ -272,7 +272,7 @@ describe('contact-us-form decorate', () => {
       submit(block);
       const nodes = block.querySelectorAll('.contact-us-form-thank-you');
       expect(nodes).to.have.lengthOf(1);
-      expect(nodes[0].textContent).to.equal('Thank you. We have received your message.');
+      expect(nodes[0].textContent).to.equal('Thank you. We have received your data submitted through form.');
     });
 
     it('hides the thank-you when the user starts typing again', () => {
