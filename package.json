@@ -41,6 +41,7 @@
     "include": [
       "blocks/form/**/*.js",
       "blocks/form/rules/*.js",
+      "blocks/contact-us-form/**/*.js",
       "scripts/form-editor-support.js"
     ],
     "report-dir": "coverage",
