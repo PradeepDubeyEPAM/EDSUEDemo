@@ -5,7 +5,7 @@ const DEFAULTS = {
   emailLabel: 'Email',
   phoneLabel: 'Phone',
   submitLabel: 'Submit',
-  thankYouMessage: 'Thank you. We have received your message.',
+  thankYouMessage: 'Thank you. We have received your data submitted through form.',
   nameError: 'Please enter your name.',
   emailError: 'Please enter a valid email address.',
   phoneError: 'Please enter a valid phone number.',
