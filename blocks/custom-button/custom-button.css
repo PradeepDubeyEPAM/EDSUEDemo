@@ -25,7 +25,7 @@ button.custom-button {
 .custom-button-block .button,
 [data-block-name="custom-button"] a.button,
 .custom-button a.button {
-    background: #87CEEB !important; /* skyblue */
+    background: #FF0000 !important; /* red */
     color: #04263a !important;
     border-color: rgb(4 38 58 / 6%) !important;
     display: inline-flex !important;
@@ -33,7 +33,7 @@ button.custom-button {
     padding: 0.5rem 1rem !important;
     border-radius: 10px !important;
     text-decoration: none !important;
-    box-shadow: 0 6px 18px rgb(135 206 235 /12%) !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12) !important;
     transition: transform .14s ease, box-shadow .14s ease, background-color .12s ease !important;
 }
 
@@ -48,7 +48,7 @@ button.custom-button {
 .custom-button a.button:focus:not(:disabled) {
     transform: translateY(-1px) scale(1.04) !important;
     box-shadow: 0 12px 28px rgb(4 38 58 / 9%) !important;
-    background: #66c0e6 !important;
+    background: #FF4D4D !important;
 }
 
 
